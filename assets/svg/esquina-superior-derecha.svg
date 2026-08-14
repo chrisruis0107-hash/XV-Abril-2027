@@ -1,0 +1,81 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
+
+    <defs>
+
+        <linearGradient id="gold" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#f7df83"></stop>
+            <stop offset="50%" stop-color="#d4af37"></stop>
+            <stop offset="100%" stop-color="#a67c00"></stop>
+        </linearGradient>
+
+        <linearGradient id="wine" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#b21d43"></stop>
+            <stop offset="100%" stop-color="#5c081e"></stop>
+        </linearGradient>
+
+    </defs>
+
+    <!-- Tallo -->
+
+    <path d="M400 20
+           C360 45 330 90 310 145
+           C285 205 245 245 180 275
+           C135 295 105 325 75 390" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"></path>
+
+    <!-- Hojas -->
+
+    <ellipse cx="335" cy="90" rx="18" ry="38" fill="#365d3b" transform="rotate(30 335 90)"></ellipse>
+
+    <ellipse cx="270" cy="175" rx="18" ry="42" fill="#466d45" transform="rotate(-28 270 175)"></ellipse>
+
+    <ellipse cx="185" cy="255" rx="16" ry="34" fill="#365d3b" transform="rotate(20 185 255)"></ellipse>
+
+    <!-- Rosa principal -->
+
+    <g transform="translate(392 28)">
+
+        <circle cx="0" cy="0" r="34" fill="url(#wine)"></circle>
+
+        <path d="
+        M0 -26
+        C18 -24 24 -12 16 0
+        C28 6 30 22 12 30
+        C2 18 -4 10 -6 0
+        C-14 -8 -10 -22 0 -26Z" fill="#d53b64"></path>
+
+        <circle cx="0" cy="0" r="8" fill="url(#gold)"></circle>
+
+    </g>
+
+    <!-- Flor secundaria -->
+
+    <g transform="translate(302 120) scale(.75)">
+
+        <circle cx="0" cy="0" r="24" fill="#91223c"></circle>
+
+        <circle cx="0" cy="0" r="6" fill="url(#gold)"></circle>
+
+    </g>
+
+    <!-- Capullos -->
+
+    <circle cx="215" cy="212" r="8" fill="#b71d46"></circle>
+
+    <circle cx="150" cy="305" r="6" fill="#b71d46"></circle>
+
+    <!-- Destellos -->
+
+    <g fill="url(#gold)">
+
+        <circle cx="255" cy="58" r="2"></circle>
+
+        <circle cx="190" cy="120" r="2"></circle>
+
+        <circle cx="130" cy="225" r="2"></circle>
+
+        <circle cx="90" cy="320" r="2"></circle>
+
+    </g>
+
+</svg>

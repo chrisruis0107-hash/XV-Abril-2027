@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XV Años | Abril</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- AOS CSS -->
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+/>
+
+<!-- GLightbox -->
+<link rel="stylesheet"
+
+href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"> 
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+<!-- ========================= -->
+<!-- PANTALLA DE BIENVENIDA -->
+<!-- ========================= -->
+
+<div id="bienvenida">
+
+    <!-- Esquinas -->
+
+    <img src="assets/img/esquinas/esquina-superior-izquierda.png"
+         class="flor esq-si">
+
+    <img src="assets/img/esquinas/esquina-superior-derecha.png"
+         class="flor esq-sd">
+
+    <img src="assets/img/esquinas/esquina-inferior-izquierda.png"
+         class="flor esq-ii">
+
+    <img src="assets/img/esquinas/esquina-inferior-derecha.png"
+         class="flor esq-id">
+
+    <!-- Mariposa -->
+
+    <img src="assets/img/mariposas/mariposa-1.png"
+         class="mariposa bienvenida-mariposa">
+
+    <!-- Destellos -->
+
+    <img src="assets/img/destellos/destello-1.png"
+         class="destello d1">
+
+    <img src="assets/img/destellos/destello-2.png"
+         class="destello d2">
+
+    <!-- Tarjeta -->
+
+    <div class="tarjeta">
+
+    <div class="sello">
+
+    <img
+        src="assets/img/sellos/sello-xv.png"
+        alt="Sello XV">
+
+</div>
+
+        <h2>Has recibido una</h2>
+
+        <h1>Invitación Especial</h1>
+
+        <p>
+            Con mucha alegría deseo compartir contigo uno de los días más importantes de mi vida.
+        </p>
+
+        <button id="btnEntrar">
+            Abrir Invitación
+        </button>
+
+    </div>
+
+</div>
+<main id="inicio" class="hero portada">
+
+<!-- Decoración portada -->
+
+<img src="assets/img/mariposas/mariposa-2.png"
+     class="hero-mariposa">
+
+<img src="assets/img/ornamentos/ornamento-1.png"
+     class="hero-ornamento">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-card" data-aos="zoom-in">
+
+    <!-- Mariposa -->
+
+    <img
+        src="assets/img/mariposas/mariposa-2.png"
+        class="hero-mariposa"
+        alt="Mariposa">
+
+    <!-- Destellos -->
+
+    <img
+        src="assets/img/destellos/destello-1.png"
+        class="hero-destello hero-d1"
+        alt="">
+
+    <img
+        src="assets/img/destellos/destello-2.png"
+        class="hero-destello hero-d2"
+        alt="">
+
+    <span class="hero-subtitulo">
+
+        Mis XV Años
+
+    </span>
+
+    <h1 class="hero-nombre">
+
+        Abril
+
+    </h1>
+
+    <!-- Ornamento -->
+
+    <img
+        src="assets/img/ornamentos/ornamento-1.png"
+        class="hero-divisor"
+        alt="">
+
+    <p class="hero-fecha">
+
+        Sábado
+
+        <strong>24 de Abril de 2027</strong>
+
+        6:00 PM
+
+    </p>
+
+    <p class="hero-frase">
+
+        "Hoy comienza una nueva etapa llena de sueños,
+        ilusiones y esperanza.
+        Gracias por acompañarme a escribir uno de los
+        capítulos más importantes de mi vida."
+
+    </p>
+
+    <button id="btnMusica">
+
+        ▶ Reproducir música
+
+    </button>
+
+    <audio id="musica" loop>
+
+        <source
+            src="assets/musica/vals.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+</div>
+
+</main>
+<!-- ========================= -->
+<!-- CUENTA REGRESIVA -->
+<!-- ========================= -->
+
+<section
+    id="contador"
+    class="contador"
+    data-aos="fade-up">
+
+    <div class="contador-card">
+
+        <!-- Destello -->
+
+        <img
+            src="assets/img/destellos/destello-1.png"
+            class="contador-destello contador-d1"
+            alt="">
+
+        <!-- Título -->
+
+        <span class="contador-subtitulo">
+
+            La cuenta regresiva ha comenzado
+
+        </span>
+
+        <h2>
+
+            Faltan
+
+        </h2>
+
+        <!-- Ornamento -->
+
+        <img
+            src="assets/img/ornamentos/ornamento-2.png"
+            class="contador-divisor"
+            alt="">
+
+        <!-- Contador -->
+
+        <div class="tiempo">
+
+            <div
+                class="caja"
+                data-aos="zoom-in"
+                data-aos-delay="100">
+
+                <span id="dias">00</span>
+
+                <p>Días</p>
+
+            </div>
+
+            <div
+                class="caja"
+                data-aos="zoom-in"
+                data-aos-delay="200">
+
+                <span id="horas">00</span>
+
+                <p>Horas</p>
+
+            </div>
+
+            <div
+                class="caja"
+                data-aos="zoom-in"
+                data-aos-delay="300">
+
+                <span id="minutos">00</span>
+
+                <p>Minutos</p>
+
+            </div>
+
+            <div
+                class="caja"
+                data-aos="zoom-in"
+                data-aos-delay="400">
+
+                <span id="segundos">00</span>
+
+                <p>Segundos</p>
+
+            </div>
+
+        </div>
+
+        <!-- Frase -->
+
+        <p class="contador-frase">
+
+            Cada segundo nos acerca
+            al día más esperado.
+
+        </p>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>❦</span>
+</div>
+
+<section id="invitacion" class="invitacion">
+
+    <div class="contenedor">
+
+        <h2>Con gran alegría</h2>
+
+        <h3>Te invito a celebrar mis XV años</h3>
+
+        <p>
+            Acompáñame a vivir una noche llena de alegría, sueños y momentos inolvidables.
+            Tu presencia hará que este día sea aún más especial.
+        </p>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>❦</span>
+</div>
+
+<section
+    id="misa"
+    class="misa"
+    data-aos="fade-up">
+
+    <div class="misa-card">
+
+        <div class="icono-misa">
+            ⛪
+        </div>
+
+        <h2>Ceremonia Religiosa</h2>
+
+        <p class="texto">
+            Agradezco a Dios por permitirme llegar a este momento tan especial y me encantaría que me acompañaras a recibir su bendición.
+        </p>
+
+        <div class="datos">
+
+            <p><strong>📅 Fecha:</strong> 24 de abril de 2027</p>
+
+            <p><strong>🕕 Hora:</strong> 6:00 PM</p>
+
+            <p><strong>📍 Lugar:</strong> Parroquia San José (Temporal)</p>
+
+        </div>
+
+        <a
+    href="https://maps.app.goo.gl/zzEPovRXKLZ3wwpt9"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn-mapa">
+
+    📍 Ver ubicación
+
+</a>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>🥂</span>
+</div>
+
+<!-- ========================= -->
+<!-- RECEPCIÓN -->
+<!-- ========================= -->
+
+<section
+    id="recepcion"
+    class="recepcion"
+    data-aos="fade-up">
+
+    <div class="recepcion-card">
+
+        <div class="icono-recepcion">
+            🥂
+        </div>
+
+        <h2>Recepción</h2>
+
+        <p class="texto">
+            Después de la ceremonia religiosa, te esperamos para compartir una noche llena de alegría,
+            música y momentos inolvidables junto a familiares y amigos.
+        </p>
+
+        <div class="datos">
+
+            <p>
+                <strong>📅 Fecha:</strong>
+                24 de abril de 2027
+            </p>
+
+            <p>
+                <strong>🕘 Hora:</strong>
+                8:00 PM
+            </p>
+
+            <p>
+                <strong>📍 Lugar:</strong>
+                Salón de Eventos (Temporal)
+            </p>
+
+        </div>
+
+        <a
+    href="https://maps.app.goo.gl/UUFPpbbyPph3cRqY9"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn-mapa">
+
+    📍 Ver ubicación
+
+</a>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>❦</span>
+</div>
+
+<!-- ========================= -->
+<!-- PADRES -->
+<!-- ========================= -->
+
+<section
+    id="padres"
+    class="padres"
+    data-aos="fade-up">
+
+    <div class="padres-card">
+
+        <div class="icono-padre">
+            ✨
+        </div>
+
+        <h2>Con amor</h2>
+
+        <h3>Mis padres</h3>
+
+        <p>
+            Gracias por ser mi guía, mi apoyo y mi mayor inspiración.
+            Este día tan especial no sería posible sin su amor y acompañamiento.
+        </p>
+
+        <div class="nombres">
+
+            <p>
+                <strong>Nombre de mamá</strong>
+            </p>
+
+            <span>&</span>
+
+            <p>
+                <strong>Nombre de papá</strong>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>❦</span>
+</div>
+
+<!-- ========================= -->
+<!-- PADRINOS -->
+<!-- ========================= -->
+
+<section
+    id="padrinos"
+    class="padrinos"
+    data-aos="fade-up">
+
+    <div class="padrinos-card">
+
+        <div class="icono-padrinos">
+            🤍
+        </div>
+
+        <h2>Con cariño</h2>
+
+        <h3>Mis padrinos</h3>
+
+        <p>
+            Gracias por aceptar acompañarme en este momento tan importante
+            de mi vida y formar parte de este día tan especial.
+        </p>
+
+        <div class="nombres">
+
+            <p>
+                <strong>Nombre de padrino</strong>
+            </p>
+
+            <span>&</span>
+
+            <p>
+                <strong>Nombre de madrina</strong>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>❦</span>
+</div>
+
+<!-- ========================= -->
+<!-- GALERÍA -->
+<!-- ========================= -->
+
+<section
+    id="galeria"
+    class="galeria"
+    data-aos="fade-up">
+
+    <div class="galeria-contenedor">
+
+        <h2>Galería</h2>
+
+        <h3>Momentos que cuentan mi historia</h3>
+
+        <p>
+            Cada fotografía guarda un recuerdo, una sonrisa y un sueño que me ha llevado hasta este hermoso momento.
+        </p>
+
+        <div class="grid-galeria">
+
+    <a href="assets/img/foto1.jpg" class="galeria-item">
+        <img src="assets/img/foto1.jpg" alt="Foto 1">
+    </a>
+
+    <a href="assets/img/foto2.jpg" class="galeria-item">
+        <img src="assets/img/foto2.jpg" alt="Foto 2">
+    </a>
+
+    <a href="assets/img/foto3.jpg" class="galeria-item">
+        <img src="assets/img/foto3.jpg" alt="Foto 3">
+    </a>
+
+    <a href="assets/img/foto4.jpg" class="galeria-item">
+        <img src="assets/img/foto4.jpg" alt="Foto 4">
+    </a>
+
+</div>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>❦</span>
+</div>
+
+<!-- ========================= -->
+<!-- CONFIRMACIÓN -->
+<!-- ========================= -->
+
+<section
+    id="confirmacion"
+    class="confirmacion"
+    data-aos="fade-up">
+
+    <div class="confirmacion-card">
+
+        <div class="icono-confirmacion">
+            💌
+        </div>
+
+        <h2>Confirmación de asistencia</h2>
+
+        <h3>¡Espero contar con tu presencia!</h3>
+
+        <p>
+            Tu compañía hará que este día sea aún más especial.
+            Te agradeceré mucho confirmar tu asistencia antes del evento.
+        </p>
+
+        <div class="fecha-confirmacion">
+
+            Confirmar antes del
+
+            <strong>10 de abril de 2027</strong>
+
+        </div>
+
+        <div class="botones-confirmacion">
+
+    <a
+        href="https://wa.me/524811401877?text=Hola%20😊%0A%0ACon%20mucho%20gusto%20confirmo%20mi%20asistencia%20a%20los%20XV%20años%20de%20Abril.%20¡Nos%20vemos%20ese%20gran%20día!"
+        target="_blank"
+        class="btn-confirmar">
+
+        ✅ Sí asistiré
+
+    </a>
+
+    <a
+        href="https://wa.me/524811401877?text=Hola%20😊%0A%0AMuchas%20gracias%20por%20la%20invitación.%20Lamentablemente%20no%20podré%20acompañarlos,%20pero%20les%20deseo%20que%20tengan%20una%20celebración%20inolvidable."
+        target="_blank"
+        class="btn-declinar">
+
+        ❌ No podré asistir
+
+    </a>
+
+</div>
+
+    </div>
+
+</section>
+
+<div class="separador">
+    <span>❦</span>
+</div>
+
+<!-- ========================= -->
+<!-- DESPEDIDA -->
+<!-- ========================= -->
+
+<section
+    id="despedida"
+    class="despedida"
+    data-aos="fade-up">
+
+    <div class="despedida-card">
+
+        <div class="icono-despedida">
+            ✨
+        </div>
+
+        <h2>Gracias</h2>
+
+        <h3>¡Te espero con mucha ilusión!</h3>
+
+        <p>
+            Lo más valioso para mí será compartir este momento contigo.
+            Gracias por formar parte de este día tan especial.
+        </p>
+
+        <div class="firma">
+
+            <span>Con cariño</span>
+
+            <h1>Abril</h1>
+
+        </div>
+
+    </div>
+
+</section>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/app.js"></script>
+
+<!-- ========================= -->
+<!-- MARIPOSAS -->
+<!-- ========================= -->
+
+<div class="butterfly butterfly1">🦋</div>
+<div class="butterfly butterfly2">🦋</div>
+<div class="butterfly butterfly3">🦋</div>
+<div class="butterfly butterfly4">🦋</div>
+
+<div id="sparkles"></div>
+
+<!-- ========================= -->
+<!-- BOTÓN FLOTANTE MÚSICA -->
+<!-- ========================= -->
+
+<button id="musicFloat" title="Música">
+
+    🎵
+
+</button>
+
+
+
+</body>
+</html>
