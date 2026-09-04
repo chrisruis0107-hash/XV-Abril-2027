@@ -471,185 +471,378 @@ button:hover{
    CEREMONIA RELIGIOSA
 =========================== */
 
-.misa{
+.misa {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 90px 20px;
 
-    min-height:100vh;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    padding:80px 20px;
-
-    background:#140006;
-
+    background:
+        radial-gradient(circle at center,
+        rgba(212,175,55,.08),
+        transparent 55%),
+        #140006;
 }
 
-.misa-card{
 
-    width:100%;
-    max-width:700px;
+/* TARJETA */
 
-    background:rgba(255,255,255,.06);
+.misa-card {
+    position: relative;
 
-    border:1px solid rgba(212,175,55,.25);
+    width: 100%;
+    max-width: 700px;
 
-    border-radius:25px;
+    box-sizing: border-box;
 
-    padding:50px;
+    padding: 55px 50px;
 
-    text-align:center;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.09),
+            rgba(255,255,255,.035)
+        );
 
-    backdrop-filter:blur(10px);
+    border: 1px solid rgba(212,175,55,.35);
 
+    border-radius: 28px;
+
+    text-align: center;
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.35),
+        0 0 35px rgba(212,175,55,.08);
+
+    overflow: hidden;
 }
 
-.icono-misa{
 
-    font-size:70px;
+/* BRILLO DECORATIVO */
 
-    margin-bottom:20px;
+.misa-card::before {
+    content: "";
+    position: absolute;
 
+    width: 180px;
+    height: 180px;
+
+    top: -90px;
+    left: -90px;
+
+    background: rgba(212,175,55,.08);
+
+    border-radius: 50%;
+
+    filter: blur(10px);
 }
 
-.misa h2{
 
-    font-family:'Cinzel',serif;
+/* ICONO */
 
-    color:#d4af37;
+.icono-misa {
+    font-size: 58px;
 
-    margin-bottom:25px;
+    margin-bottom: 20px;
 
+    filter:
+        drop-shadow(0 0 8px rgba(212,175,55,.35));
 }
 
-.texto{
 
-    font-size:18px;
+/* TÍTULO */
 
-    line-height:30px;
+.misa h2 {
+    font-family: 'Cinzel', serif;
 
-    margin-bottom:35px;
+    color: #d4af37;
 
+    font-size: 28px;
+
+    letter-spacing: 2px;
+
+    margin: 0 0 18px;
 }
 
-.datos{
 
-    margin-bottom:35px;
+/* SEPARADOR */
 
+.misa h2::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    height: 2px;
+
+    margin: 15px auto 0;
+
+    background: #d4af37;
+
+    box-shadow:
+        0 0 8px rgba(212,175,55,.45);
 }
 
-.datos p{
 
-    margin:15px 0;
+/* TEXTO */
 
-    font-size:18px;
+.misa .texto {
+    max-width: 580px;
 
+    margin: 30px auto 40px;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: rgba(255,255,255,.9);
 }
 
-.btn-mapa{
 
-    display:inline-block;
+/* DATOS */
 
-    text-decoration:none;
+.datos {
+    margin-bottom: 38px;
 
-    background:#8c102b;
+    padding: 22px 15px;
 
-    color:white;
+    border-top: 1px solid rgba(212,175,55,.18);
 
-    border:none;
-
-    border-radius:50px;
-
-    padding:16px 40px;
-
-    font-size:18px;
-
-    cursor:pointer;
-
-    transition:.3s;
-
+    border-bottom: 1px solid rgba(212,175,55,.18);
 }
 
-.btn-mapa:hover{
 
-    background:#d4af37;
+.datos p {
+    margin: 17px 0;
 
-    color:#3b0008;
+    font-size: 16px;
 
+    line-height: 1.6;
+
+    color: rgba(255,255,255,.9);
+}
+
+
+.datos strong {
+    color: #d4af37;
+
+    font-family: 'Cinzel', serif;
+
+    letter-spacing: .5px;
+}
+
+
+/* BOTÓN MAPA */
+
+.btn-mapa {
+    display: inline-block;
+
+    text-decoration: none;
+
+    background: #8c102b;
+
+    color: white;
+
+    border: 1px solid rgba(212,175,55,.25);
+
+    border-radius: 50px;
+
+    padding: 15px 38px;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.25);
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.btn-mapa:hover {
+    background: #d4af37;
+
+    color: #3b0008;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(212,175,55,.25);
 }
 /* ===========================
    RECEPCIÓN
 =========================== */
 
-.recepcion{
+/* ===========================
+   RECEPCIÓN
+=========================== */
 
-    min-height:100vh;
+.recepcion {
+    min-height: 100vh;
 
-    display:flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-    justify-content:center;
+    padding: 90px 20px;
 
-    align-items:center;
-
-    padding:80px 20px;
-
-    background:#1b0008;
-
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(212,175,55,.08),
+            transparent 55%
+        ),
+        #1b0008;
 }
 
 
-.recepcion-card{
+/* TARJETA */
 
-    width:100%;
+.recepcion-card {
+    position: relative;
 
-    max-width:700px;
+    width: 100%;
+    max-width: 700px;
 
-    background:rgba(255,255,255,.06);
+    box-sizing: border-box;
 
-    border:1px solid rgba(212,175,55,.25);
+    padding: 55px 50px;
 
-    border-radius:25px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.09),
+            rgba(255,255,255,.035)
+        );
 
-    padding:50px;
+    border: 1px solid rgba(212,175,55,.35);
 
-    text-align:center;
+    border-radius: 28px;
 
-    backdrop-filter:blur(10px);
+    text-align: center;
 
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.35),
+        0 0 35px rgba(212,175,55,.08);
+
+    overflow: hidden;
 }
 
 
-.icono-recepcion{
+/* BRILLO DECORATIVO */
 
-    font-size:70px;
+.recepcion-card::before {
+    content: "";
 
-    margin-bottom:20px;
+    position: absolute;
 
+    width: 180px;
+    height: 180px;
+
+    top: -90px;
+    left: -90px;
+
+    background: rgba(212,175,55,.08);
+
+    border-radius: 50%;
+
+    filter: blur(10px);
 }
 
 
-.recepcion h2{
+/* ICONO */
 
-    font-family:'Cinzel',serif;
+.icono-recepcion {
+    font-size: 58px;
 
-    color:#d4af37;
+    margin-bottom: 20px;
 
-    margin-bottom:25px;
-
+    filter:
+        drop-shadow(
+            0 0 8px rgba(212,175,55,.35)
+        );
 }
 
 
-.recepcion .texto{
+/* TÍTULO */
 
-    font-size:18px;
+.recepcion h2 {
+    font-family: 'Cinzel', serif;
 
-    line-height:30px;
+    color: #d4af37;
 
-    margin-bottom:35px;
+    font-size: 28px;
+
+    letter-spacing: 2px;
+
+    margin: 0 0 18px;
+}
+
+
+/* SEPARADOR */
+
+.recepcion h2::after {
+    content: "";
+
+    display: block;
+
+    width: 70px;
+    height: 2px;
+
+    margin: 15px auto 0;
+
+    background: #d4af37;
+
+    box-shadow:
+        0 0 8px rgba(212,175,55,.45);
+}
+
+
+/* TEXTO */
+
+.recepcion .texto {
+    max-width: 580px;
+
+    margin: 30px auto 40px;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: rgba(255,255,255,.9);
+}
+@media (max-width: 600px) {
+
+    .recepcion {
+        padding: 60px 12px;
+    }
+
+    .recepcion-card {
+        padding: 40px 22px;
+    }
+
+    .recepcion h2 {
+        font-size: 22px;
+        line-height: 1.25;
+    }
+
+    .recepcion .texto {
+        font-size: 15px;
+        line-height: 1.65;
+        margin-top: 25px;
+    }
 
 }
+
 /* ===========================
    PADRES
 =========================== */
@@ -3326,13 +3519,13 @@ CAJAS
 
     linear-gradient(
 
-    rgba(255,255,255,.12),
+    rgba(255,255,255,.18),
 
-    rgba(255,255,255,.04)
+    rgba(255,255,255,.08)
 
     );
 
-    border:1px solid rgba(255,255,255,.15);
+    border:1px solid rgba(212,175,55,.18);
 
     transition:.35s;
 

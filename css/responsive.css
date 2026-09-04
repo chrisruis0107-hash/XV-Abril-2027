@@ -1,0 +1,134 @@
+/* =========================================
+   AJUSTES PARA CELULAR
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    /* Evita que cualquier elemento provoque
+       desplazamiento horizontal */
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    /* =====================================
+       CONTADOR
+       ===================================== */
+
+    .contador {
+        width: 100%;
+        max-width: 100%;
+        padding: 40px 12px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+
+    .contador-card {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 35px 18px;
+        margin: 0 auto;
+    }
+
+
+    /* Título "LA CUENTA REGRESIVA" */
+
+    .contador-card h2 {
+        max-width: 100%;
+        text-align: center;
+        font-size: 1rem;
+        letter-spacing: 4px;
+        line-height: 1.5;
+    }
+
+
+    /* "Faltan" */
+
+    .contador-card h3 {
+        text-align: center;
+        font-size: 2.8rem;
+        max-width: 100%;
+    }
+
+
+    /* Contenedor de las 4 cajas */
+
+    .tiempo {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        box-sizing: border-box;
+    }
+
+
+    /* Cada caja */
+
+    .caja {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 22px 8px;
+    }
+
+
+    /* Números */
+
+    .caja span {
+        font-size: 2.7rem;
+        line-height: 1;
+    }
+
+
+    /* Texto DÍAS / HORAS / MINUTOS / SEGUNDOS */
+
+    .caja p {
+        font-size: .75rem;
+        letter-spacing: 1.5px;
+        white-space: nowrap;
+    }
+
+
+    /* Frase debajo del contador */
+
+    .contador-frase {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.5;
+        padding: 0 5px;
+        margin-top: 25px;
+    }
+
+
+    /* Decoraciones del contador */
+
+    .contador::before,
+    .contador::after {
+        width: 90px;
+        height: 90px;
+    }
+
+
+    .contador-card::before,
+    .contador-card::after {
+        width: 75px;
+        height: 75px;
+    }
+
+
+    /* Ocultar mariposas del contador */
+
+    .contador .mariposa,
+    .contador img[src*="mariposa"] {
+        display: none;
+    }
+
+  }  

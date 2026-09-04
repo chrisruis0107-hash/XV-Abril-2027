@@ -154,38 +154,45 @@ setInterval(crearDestello,350);
 // BOTÓN FLOTANTE DE MÚSICA
 // ===========================
 
-const musicFloat = document.getElementById("musicFloat");
+document.addEventListener("DOMContentLoaded", () => {
 
-musicFloat.addEventListener("click", () => {
+    const musicFloat = document.getElementById("musicFloat");
 
-    if (musica.paused) {
+    if (!musicFloat) return;
 
-        musica.play();
+    musicFloat.addEventListener("click", () => {
 
-        boton.textContent = "⏸ Pausar música";
+        if (musica.paused) {
+
+            musica.play();
+
+            boton.textContent = "⏸ Pausar música";
+
+            musicFloat.textContent = "🎵";
+
+        } else {
+
+            musica.pause();
+
+            boton.textContent = "▶ Reproducir música";
+
+            musicFloat.textContent = "🔇";
+
+        }
+
+    });
+
+    musica.addEventListener("play", () => {
 
         musicFloat.classList.add("playing");
 
-    } else {
+    });
 
-        musica.pause();
-
-        boton.textContent = "▶ Reproducir música";
+    musica.addEventListener("pause", () => {
 
         musicFloat.classList.remove("playing");
 
-    }
+    });
 
 });
 
-musica.addEventListener("play",()=>{
-
-    musicFloat.classList.add("playing");
-
-});
-
-musica.addEventListener("pause",()=>{
-
-    musicFloat.classList.remove("playing");
-
-});
